@@ -1,55 +1,74 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-color: #333;
+    --light-color: #c2c2c2;
+    --white-color: #fff;
+    --primary-color: #007bff;
+    --secondary-color: #0056b3;
+    --right-color: #09c909;
+    --wrong-color: #ffa500;
+}
+
 body {
     font-family: Arial, sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f0f0f0;
-    margin: 0;
+    background-color: var(--bg-color);
 }
 
 .container {
     text-align: center;
-    background: #fff;
-    padding: 20px;
+    background: var(--bg-color);
+    margin: 2rem;
+    padding: 1.5rem;
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    color: var(--light-color);
 }
 
 h1 {
-    color: #333;
+    padding: 1rem;
 }
 
 input {
-    padding: 10px;
-    font-size: 16px;
-    margin: 10px 0;
-    width: calc(100% - 22px);
+    padding: .8rem;
+    font-size: 1rem;
+    margin: 1.5rem 0;
+    width: calc(100% - 1.5rem);
+    background-color: var(--light-color);
+    border-radius: 10px;
 }
 
 button {
     padding: 10px 20px;
     font-size: 16px;
-    background-color: #007bff;
-    color: #fff;
+    background-color: var(--primary-color);
+    color: var(--white-color);
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #0056b3;
+    background-color: var(--secondary-color);
 }
 
 #message {
-    margin-top: 20px;
-    font-size: 18px;
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
 }
 
 #message.right {
-    color: #008000;
+    color: var(--right-color);
 }
 
 #message.wrong {
-    color: #ffa500;
+    color: var(--wrong-color);
 }

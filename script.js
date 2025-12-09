@@ -21,10 +21,10 @@ document.addEventListener('DOMContentLoaded', () => {
             randomNumber = Math.floor(Math.random() * 100) + 1
             attempts = 0
         } else if (userGuess < randomNumber) {
-            message.textContent = 'Tente um número maior!'
+            message.textContent = 'Tente um número maior!⬆️'
             message.classList.add('wrong')
         } else {
-            message.textContent = 'Tente um número menor!'
+            message.textContent = 'Tente um número menor!⬇️'
             message.classList.add('wrong')
         }
 
